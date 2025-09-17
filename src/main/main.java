@@ -1,20 +1,24 @@
 
 package main;
 
+import java.util.Scanner;
+
 public class main {
 
     static String[] pakli = new String[22];
+    Scanner sc = new Scanner(System.in);
         
     public static void main(String[] args) {
-        
-        String[] szinek = {"P","T","Z","M" };
-        String[] ertek = {"Ász", "Kiraly", " Fel", "X", "IX", "VIII", "VII", "VI", "V"};
-        
+      
+        osszerak();
+        kirak();
         
     }
     
-    public void Osszerak(String[] szinek, String[] ertek){
+    public static void osszerak(){
         
+        String[] szinek = {"P","T","Z","M" };
+        String[] ertek = {"Ász", "Kiraly", " Fel", "X", "IX", "VIII", "VII", "VI", "V"};
         int sz = 1;
         for (int i = 0; i < szinek.length-1; i++) {
             for (int j = 0; j < ertek.length-1; j++) {
@@ -30,7 +34,7 @@ public class main {
         
     }
     
-    public void Kirak(){
+    public static void kirak(){
         for (int i = 0; i < pakli.length; i++) {
             System.out.println("%-7s".formatted(pakli[i]));
             if(i % 3 == 0){
@@ -38,6 +42,12 @@ public class main {
                         
             }
         }
+        
+    }
+    
+    public static void beker(){
+        
+        
         
     }
     
